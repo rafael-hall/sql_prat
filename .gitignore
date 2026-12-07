@@ -1,0 +1,6 @@
+*.db
+*.sqlite
+.env
+*.pdf
+*.jpg
+*.jpeg
