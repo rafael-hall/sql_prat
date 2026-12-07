@@ -20,6 +20,15 @@ sqlite3 -header -column vagas.db
 
 Dentro do `sqlite3`, `.read sql/03_exercicios.sql` executa as suas respostas e `.quit` sai.
 
+## SQL Server (Management Studio)
+
+A pasta `sqlserver/` tem a mesma base adaptada para T-SQL. No Management Studio, abra e execute (F5), nesta ordem:
+
+1. `sqlserver/01_schema.sql` (cria o banco `sql_prat` e as tabelas)
+2. `sqlserver/02_seed.sql` (insere os dados)
+
+Depois, abra `sql/03_exercicios.sql`, escolha o banco `sql_prat` e resolva. O gabarito é `sqlserver/04_respostas.sql`. Nos exercícios 14 e 15, use `TOP` no lugar de `LIMIT`.
+
 ## Arquivos
 
 | Arquivo | Conteúdo |
