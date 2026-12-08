@@ -62,3 +62,6 @@ INSERT INTO candidaturas (id, candidato_id, vaga_id, data_candidatura, status) V
 (18, 9, 1, '2026-10-07', 'enviada'),
 (19, 5, 4, '2026-10-12', 'recusada'),
 (20, 6, 1, '2026-10-18', 'enviada');
+
+
+SELECT * FROM empresas
