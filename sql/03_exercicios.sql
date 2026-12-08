@@ -112,6 +112,7 @@ GROUP BY area
 -- 11. Menor salario_min, maior salario_max e media do salario_min por nivel.
 
 SELECT 
+	nivel,
 	MIN(salario_min) AS 'menor salario',
 	max(salario_max) AS 'maior salario', 
 	AVG(salario_min) AS 'media salarial'
@@ -149,12 +150,17 @@ SELECT TOP(5)
 	salario_max
 FROM 
 	vagas
+WHERE ativa = 1
 ORDER BY salario_max DESC
 
 
 -- 15. As 3 candidaturas mais recentes.
 
-SELECT * FROM candidaturas ORDER BY data_candidatura DESC
+SELECT TOP(3)
+	* 
+FROM 
+	candidaturas 
+ORDER BY data_candidatura DESC
 
 -- ===== Modulo 6: projeto final =====
 
